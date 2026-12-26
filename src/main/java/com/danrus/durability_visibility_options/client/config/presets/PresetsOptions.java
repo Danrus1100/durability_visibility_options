@@ -91,8 +91,18 @@ public class PresetsOptions {
                 )
                 .option(
                     ButtonOption.createBuilder()
-                        .action((button, context) -> Util.getPlatform().openFile(ConfigPresets.PRESETS_DIR.toFile()))
-                        .name(Component.translatable("durability_visibility_options.config.presets.open_folder"))
+//? if >=26.3 {
+                            .action((button, context) -> {
+                                try {
+                                    if (java.awt.Desktop.isDesktopSupported()) {
+                                        java.awt.Desktop.getDesktop().open(ConfigPresets.PRESETS_DIR.toFile());
+                                    }
+                                } catch (Exception ignored) {}
+                            })
+//?} else {
+/*.action((button, context) -> Util.getPlatform().openFile(ConfigPresets.PRESETS_DIR.toFile()))*/
+//?}
+                            .name(Component.translatable("durability_visibility_options.config.presets.open_folder"))
                         .text(Component.translatable("durability_visibility_options.config.presets.open_folder.open"))
                         .build()
                 )
