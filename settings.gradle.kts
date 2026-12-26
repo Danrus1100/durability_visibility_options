@@ -16,6 +16,8 @@ stonecutter {
     create(rootProject) {
         // 1.19.4 - 1.16.5 has different GUI rendering system, so...
         versions(
+            "26.4",     // 26.4 26.4.1
+            "26.3",
             "26.2",
             "26.1.2",  // 26.1.1 26.1
             "1.21.11",

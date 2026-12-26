@@ -2,8 +2,8 @@ plugins {
     base
     java
     `java-library`
-    id("net.fabricmc.fabric-loom-remap") version "1.17.9" apply false
-    id("net.fabricmc.fabric-loom") version "1.17.9" apply false
+    id("net.fabricmc.fabric-loom-remap") version "1.20.2" apply false
+    id("net.fabricmc.fabric-loom") version "1.20.2" apply false
     id("maven-publish")
     id("me.modmuss50.mod-publish-plugin") version "0.8.4"
 }
